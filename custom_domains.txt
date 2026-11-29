@@ -85,6 +85,7 @@ discovery.meethue.com
 
 # Tracking?
 ||tracking.voxa.majelanx.com^
+||tracker.pmman.tech^
 
 # New things to sort out and add correctly - that's a draft
 ||event-portal.dailyinnovation.biz^
