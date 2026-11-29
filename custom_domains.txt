@@ -20,6 +20,7 @@
 
 
 # Social Media Telemetry and tracking stuff
+# Meta
 ||graph.facebook.com^
 ||graph-fallback.facebook.com^
 ||test-gateway.instagram.com^
@@ -29,6 +30,7 @@
 ||graph.whatsapp.com^
 # Tik Tok
 ||byteoversea.com^
+||analytics.us.tiktok.com^
 
 # Other Big tech stuff
 ||api-adservices.apple.com^
@@ -81,11 +83,13 @@ discovery.meethue.com
 ||ads.mozilla.org^
 ||doubleclick.net^
 
+# Tracking?
+||tracking.voxa.majelanx.com^
+
 # New things to sort out and add correctly - that's a draft
-analytics.us.tiktok.com
-event-portal.dailyinnovation.biz
-fcgj2s.cdn-settings.appsflyersdk.com
-dls.di.atlas.samsung.com
-	clienttracing-pa.googleapis.com
-	ads.sportslocalmedia.com
-		www.awin1.com -> Affiliate tracker
+||event-portal.dailyinnovation.biz^
+||fcgj2s.cdn-settings.appsflyersdk.com^
+||dls.di.atlas.samsung.com^
+||clienttracing-pa.googleapis.com^
+||ads.sportslocalmedia.com^
+||www.awin1.com^
